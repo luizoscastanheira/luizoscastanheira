@@ -1,7 +1,7 @@
 # Luiz Otávio da Silva Castanheira
 
 ### Analista de Sistemas | Desenvolvedor Full Stack
-Focado em arquitetura de dados, segurança e desenvolvimento de software. Recém-formado e atuando como freelancer na construção de soluções web.
+Focado em arquitetura de dados, segurança e desenvolvimento de software. Graduado em análise e desenvolvimento de sistemas e codando projetos pessoais na construção de soluções web.
 
 ---
 
